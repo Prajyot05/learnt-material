@@ -1,0 +1,1 @@
+I was planning to build this, but a few videos in, I realised it's a very beginner level one and I need to move on to more complex projects fast, I have been staying in the same zone for too long, I need to learn new things faster and faster. I'll just watch the series to understand the process and to learn something new maybe, but I need to focus on the Ecommerce website.

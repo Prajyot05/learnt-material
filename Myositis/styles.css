@@ -1,0 +1,77 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'montserrat';
+}
+ 
+html, body {
+    height: 100%;
+    width: 100%;
+}
+
+body{
+    background: rgb(5,166,226);
+    background: radial-gradient(circle, rgba(5,166,226,1) 0%, rgba(92,163,42,1) 100%, rgba(0,212,255,1) 100%);
+}
+
+.team-structure {
+    padding: 5rem;
+}
+
+h1 {
+    text-align: center;
+    color: #000;
+    font-size: 5rem;
+    margin-bottom: 30px;
+    color: white;
+}
+
+.card-container{
+    display: flex;
+    flex-wrap: wrap;
+    flex-shrink: 0;
+    gap: 5rem;
+}
+
+.card {
+    background-color: #fff;
+    border: 2px solid #05A6E2;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 27%;
+}
+
+.card h2 {
+    color: #05A6E2;
+    font-size: 1.8rem;
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: #5CA32A;
+    font-size: 1.2rem;
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+.card ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+.card ul li {
+    background-color: #f9f9f9;
+    margin: 5px 0;
+    padding: 10px;
+    border-radius: 5px;
+    color: #333;
+    border-left: 5px solid #05A6E2;
+}
+
+li span{
+    font-weight: 700;
+}

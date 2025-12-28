@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>forms</title>
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+    <article id="contact">
+        <h2>Contact Me</h2>
+        <p>I'd like to hear from you!</p>
+        <form action="https://httpbin.org/get" method="get">
+            <fieldset>
+                <legend>Personal Info</legend>
+            <p>
+                <label for="firstName">First Name</label>
+                <input type="text" name="firstName" id="firstName" placeholder="Type kar na chup chap" autocomplete="on" required>
+            </p>
+
+            <p>
+                <label for="lastName">Last Name</label>
+                <input type="text" name="lastName" id="lastName" placeholder="Type kar de vrom" autocomplete="on" required>
+            </p>
+
+            <p>
+                <label for="Password">Password</label>
+                <input type="password" name="Password" id="Password" placeholder="Mai nahi dekhunga promise" required>
+            </p>
+
+            <p>
+                <label for="decade">Favorite Decade</label>
+                <input type="number" name="decade" id="decade" min="1950" max="2020" step="10" value="1980" placeholder="Tell na" required>
+            </p>
+
+            <p>
+                <label for="coffee">Favorite Coffee</label>
+                <select name="coffee" id="coffee"> <!--We can have many attributes here but it makes everything ugly-->
+                    <optgroup label="Normal">
+                        <option value="regular">Regular Coffee</option>
+                        <option value="iced">Iced Coffee</option>
+                    </optgroup>
+
+                    <optgroup label="Inhumane">
+                        <option value="bad">Sugar-less Coffee</option>
+                        <option value="worse">Milk-less Coffee</option>
+                        <option value="best">Coffee-less Coffee</option>
+                    </optgroup>
+                    
+                </select>
+            </p>
+            </fieldset>
+            <br>
+                <h3>What is Your Favorite Food?</h3>
+                <p>
+                    <input type="radio" name="food" id="tacos" value="tacos">
+                    <label for="tacos">Tacos</label>
+                </p>
+                <p>
+                    <input type="radio" name="food" id="animals" value="animals">
+                    <label for="animals">Animals</label>
+                </p>
+                <p>
+                    <input type="radio" name="food" id="other" value="other">
+                    <label for="other">Other</label>
+                </p>
+
+            <fieldset>
+                <legend>Do You Have Pets?</legend>
+                <h3>(Humans do not count)</h3>
+                <p>
+                    <input type="checkbox" name="pets" id="humans" value="humans">
+                    <label for="humans">Humans</label>
+                </p>
+
+                <p>
+                    <input type="checkbox" name="pets" id="dog" value="dog">
+                    <label for="dog">Dogs</label>
+                </p>
+
+                <p>
+                    <input type="checkbox" name="pets" id="cat" value="cat">
+                    <label for="cat">Cats</label>
+                </p>
+
+                <p>
+                    <input type="checkbox" name="pets" id="other" value="other">
+                    <label for="other">Others</label>
+                </p>
+            </fieldset>
+            <br>
+            <fieldset>
+                <legend>Send Me a Note</legend>
+                <label for="message">Your Message: </label>
+                <br>
+                <textarea name="message" id="message" cols="30" rows="10" placeholder="Type Your Message Here"></textarea>
+            </fieldset>
+            <br>
+            <button type="submit">Submit</button>
+            <br>
+            <button type="reset">Reset</button>
+        </form>
+
+    </article>
+</body>
+</html>
